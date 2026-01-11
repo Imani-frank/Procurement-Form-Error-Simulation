@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Procurement Form Error Simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Procurement Request Form</h1>
+
+  <form id="procurementForm">
+
+    <label>
+      Item Name
+      <input class="curve" type="text" id="itemName">
+      <span class="error" id="itemError"></span>
+    </label>
+
+    <label>
+      Quantity
+      <input class="curve" type="number" id="quantity">
+      <span class="error" id="quantityError"></span>
+    </label>
+
+    <label>
+      Budget ($)
+      <input class="curve"type="number" id="budget">
+      <span class="error" id="budgetError"></span>
+    </label>
+
+    <label>
+      Supplier
+      <select class="curve" id="supplier">
+        <option value="">-- Select Supplier --</option>
+        <option value="local">Local Supplier</option>
+        <option value="international">International Supplier</option>
+      </select>
+      <span class="error" id="supplierError"></span>
+    </label>
+
+    <button class="curve" type="submit">Submit Request</button>
+
+    <p id="successMessage"></p>
+
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
